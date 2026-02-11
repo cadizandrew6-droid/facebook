@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .dashboard {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+  }
+
+  .video-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+  }
+
+  video {
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  h2 {
+    margin-bottom: 30px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <h2>WELCOME</h2>
+
+  <div class="video-card">
+    <h3>You got hacked, stupid.</h3>
+    <h3>Dev: ANDREW CADIZ</h3>
+
+    <video id="hackVideo" autoplay muted loop playsinline>
+      <source src="{{ url_for('static', filename='video/linux.mp4') }}" type="video/mp4">
+    </video>
+
+  </div>
+
+</div>
+
+<script>
+document.addEventListener("click", function() {
+    const video = document.getElementById("hackVideo");
+    video.muted = false;
+    video.play();
+}, { once: true });
+</script>
+
+  <div class="video-card">
+    <h3>You got hacked, stupid.</h3>
+    <h3>Dev: ANDREW CADIZ</h3>
+
+    <video id="hackVideo" autoplay muted loop playsinline>
+      <source src="{{ url_for('static', filename='video/linux.mp4') }}" type="video/mp4">
+    </video>
+
+  </div>
+
+</div>
+
+<script>
+document.addEventListener("click", function() {
+    const video = document.getElementById("hackVideo");
+    video.muted = false;
+    video.play();
+}, { once: true });
+</script>
+
+</body>
+</html>
